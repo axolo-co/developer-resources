@@ -11,6 +11,12 @@ This repository includes the following items:
 ## Usage
 To use the resources in this repository, simply navigate to the appropriate folder and follow the instructions provided.
 
+## JSON response review
+
+- [BestJSON JSON Diff](https://bestjson.com/json-diff) - Compare JSON response fixtures locally in the browser; free hosted proprietary tool without signup.
+
+Use synthetic before/after fixtures to inspect added, removed and changed fields during an API pull request review. Choose array comparison rules explicitly and review ignored paths; structural comparison complements schema checks and application tests.
+
 ## Contributing
 If you have any suggestions for additional resources that could be included in this repository, please feel free to open a pull request. We welcome any contributions that could help other engineering teams improve their workflow.
 
